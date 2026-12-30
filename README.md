@@ -36,4 +36,4 @@ Alternatively, copy the chosen file from `components/` into your existing projec
 
 ## License
 
-See [LICENSE](LICENSE) for the exact component scope and MIT terms. The individual component files also include the MIT copyright and permission notice.
+See [NOTICE](NOTICE) for the exact component scope and [LICENSE](LICENSE) for the canonical MIT terms. The individual component files also include the MIT copyright and permission notice.
