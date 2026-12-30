@@ -1,0 +1,175 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "spyui-starter",
+  "homepage": "https://spyui.online",
+  "items": [
+    {
+      "name": "ai-loading",
+      "type": "registry:ui",
+      "title": "Ai Loading",
+      "description": "A highly interactive and beautifully animated Ai Loading component, engineered with Framer Motion and Tailwind CSS for React.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ai-loading.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ring-loader",
+      "type": "registry:ui",
+      "title": "RingLoader",
+      "description": "A minimalist circular ring spinning indefinitely. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ring-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "core-loader",
+      "type": "registry:ui",
+      "title": "CoreLoader",
+      "description": "An animated core pulsing with a glowing central dot. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/core-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dots-loader",
+      "type": "registry:ui",
+      "title": "DotsLoader",
+      "description": "Three classic dots bouncing rhythmically. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/dots-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bars-loader",
+      "type": "registry:ui",
+      "title": "BarsLoader",
+      "description": "Vertical equalizer bars animating in a wave pattern. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/bars-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dual-loader",
+      "type": "registry:ui",
+      "title": "DualLoader",
+      "description": "Two interlocking rings chasing each other. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/dual-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sweep-loader",
+      "type": "registry:ui",
+      "title": "SweepLoader",
+      "description": "A sweeping radar-like arc tracing a circle. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/sweep-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "orbit-loader",
+      "type": "registry:ui",
+      "title": "OrbitLoader",
+      "description": "Planetary dots orbiting around a central mass. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/orbit-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "flip-loader",
+      "type": "registry:ui",
+      "title": "FlipLoader",
+      "description": "A 3D plane flipping smoothly on its axis. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/flip-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cells-loader",
+      "type": "registry:ui",
+      "title": "CellsLoader",
+      "description": "A grid of cells lighting up sequentially. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/cells-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "type-loader",
+      "type": "registry:ui",
+      "title": "TypeLoader",
+      "description": "A blinking cursor typing out a loading sequence. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/type-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "spiral-loader",
+      "type": "registry:ui",
+      "title": "SpiralLoader",
+      "description": "A hypnotic spiral drawing itself inward. Perfect for modern React and Next.js applications using Tailwind CSS.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/spiral-loader.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
