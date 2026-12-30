@@ -170,6 +170,200 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "file-upload",
+      "type": "registry:ui",
+      "title": "File Upload",
+      "description": "Animated React drag-and-drop file selection UI; connect your own upload backend.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/file-upload.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ai-input-search",
+      "type": "registry:ui",
+      "title": "Ai Input Search",
+      "description": "Animated React AI prompt and search input UI; connect your own AI service.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ai-input-search.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "fingerprint-auth-button",
+      "type": "registry:ui",
+      "title": "Fingerprint Auth Button",
+      "description": "Animated fingerprint button UI; does not perform biometric authentication.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/fingerprint-auth-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "graph-card",
+      "type": "registry:ui",
+      "title": "Graph Card",
+      "description": "Animated SVG analytics preview card for React dashboards.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/graph-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pricing-card",
+      "type": "registry:ui",
+      "title": "Pricing Card",
+      "description": "React pricing tier card with feature checklist and featured state.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/pricing-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "live-notifications",
+      "type": "registry:ui",
+      "title": "Live Notifications",
+      "description": "Animated notification indicator UI; connect your own alert data.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/live-notifications.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "attract-button",
+      "type": "registry:ui",
+      "title": "Attract Button",
+      "description": "Interactive orbit-inspired button animation for React interfaces.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/attract-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "flip-text",
+      "type": "registry:ui",
+      "title": "Flip Text",
+      "description": "React 3D character-flipping text animation.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/flip-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cursor-card",
+      "type": "registry:ui",
+      "title": "Cursor Card",
+      "description": "Interactive React card with cursor-following gradient glow.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/cursor-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dynamic-image-reveal",
+      "type": "registry:ui",
+      "title": "Dynamic Image Reveal",
+      "description": "Interactive React image reveal UI for your own media.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/dynamic-image-reveal.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "team-directory",
+      "type": "registry:ui",
+      "title": "Team Directory",
+      "description": "Expandable React team directory UI for caller-supplied member data.",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/team-directory.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "marker-text",
+      "type": "registry:ui",
+      "title": "Marker Text",
+      "description": "Animated marker-text effect for React typography.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/marker-text.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

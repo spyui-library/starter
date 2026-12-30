@@ -1,5 +1,5 @@
-License scope: the following twelve component source files in this starter repository only.
-No other Spy UI code, assets, products, trademarks or private repository files are licensed by this release.
+License scope: the following twenty-four component source files only, and their equivalent registry item source payloads.
+No other Spy UI code, assets, documentation preview images, products, trademarks or private repository files are licensed by this release.
 
 - components/ai-loading.tsx
 - components/ring-loader.tsx
@@ -13,5 +13,17 @@ No other Spy UI code, assets, products, trademarks or private repository files a
 - components/cells-loader.tsx
 - components/type-loader.tsx
 - components/spiral-loader.tsx
+- components/file-upload.tsx
+- components/ai-input-search.tsx
+- components/fingerprint-auth-button.tsx
+- components/graph-card.tsx
+- components/pricing-card.tsx
+- components/live-notifications.tsx
+- components/attract-button.tsx
+- components/flip-text.tsx
+- components/cursor-card.tsx
+- components/dynamic-image-reveal.tsx
+- components/team-directory.tsx
+- components/marker-text.tsx
 
-The canonical MIT terms in LICENSE and the embedded component notices apply only to the source file(s) identified above. Other assets and branding are excluded.
+The canonical MIT terms in LICENSE and the embedded component notices apply only to these source files. Original screenshots in previews/ and Spy UI branding are excluded. Dependencies retain their own licenses (for example Lucide ISC, Motion MIT).
