@@ -28,6 +28,26 @@ The website registry is available at [registry.json](https://spyui.online/r/star
 npx shadcn@latest add https://spyui.online/r/starter/file-upload.json
 ```
 
+## Standalone showcases
+
+Explore nine additional curated repositories. Each includes its own source, instructions, preview and license/attribution notices; their standalone demo assets are neutral replacements rather than private or third-party media.
+
+| Showcase | Source | Live demo |
+| --- | --- | --- |
+| Expandable Screen | [GitHub](https://github.com/spyui-library/expandable-screen) | [Spy UI](https://spyui.online/components/expandable-screen) |
+| App Download CTA | [GitHub](https://github.com/spyui-library/app-download-cta) | [Spy UI](https://spyui.online/blocks/app-download-cta) |
+| Circle Reveal Section | [GitHub](https://github.com/spyui-library/circle-reveal-section) | [Spy UI](https://spyui.online/blocks/circle-reveal-section) |
+| Yugha — Minimalist Developer Portfolio | [GitHub](https://github.com/spyui-library/yugha-portfolio) | [Spy UI](https://spyui.online/templates/yugha-portfolio) |
+| Nexa Mac Showcase | [GitHub](https://github.com/spyui-library/nexa-mac-showcase) | [Spy UI](https://spyui.online/blocks/nexa-mac-showcase) |
+| Split Layout | [GitHub](https://github.com/spyui-library/hero-section-split) | [Spy UI](https://spyui.online/blocks/hero-section-split) |
+| Typography Marquee | [GitHub](https://github.com/spyui-library/typography-marquee-hero) | [Spy UI](https://spyui.online/blocks/typography-marquee-hero) |
+| Cinematic Media Card | [GitHub](https://github.com/spyui-library/cinematic-media-card) | [Spy UI](https://spyui.online/components/cinematic-media-card) |
+| Parallax Depth Card | [GitHub](https://github.com/spyui-library/parallax-depth-card) | [Spy UI](https://spyui.online/components/parallax-depth-card) |
+
+## Migrating from the original standalone repositories
+
+The original 15 standalone items remain available in this combined Starter under their existing names and MIT terms. Use `npx shadcn@latest add spyui-library/starter/<item>` or `npx shadcn@latest add https://spyui.online/r/starter/<item>.json`. The old individual repository URLs may no longer be public.
+
 ## Loading states (original 12)
 
 - [ai-loading](components/ai-loading.tsx) · [live preview](https://spyui.online/components/ai-loading)
